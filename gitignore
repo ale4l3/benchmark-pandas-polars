@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Dataset generado automáticamente por el notebook (no versionar, pesa varios cientos de MB)
+dataset_sintetico.csv
+
+# Checkpoints y cachés de Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

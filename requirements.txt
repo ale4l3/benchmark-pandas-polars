@@ -1,0 +1,7 @@
+jupyter
+pandas
+polars
+numba
+psutil
+matplotlib
+nbformat
